@@ -44,6 +44,8 @@ Studio 04 — редактируемая 3D-сцена. Графитовые л�
 
 ## Источник модели
 
+Анимация сборки BMW M4 в Studio 04 — созданная в Blender копия [видео, ранее опубликованного в Threads](https://www.threads.com/share/EFJnH_puF).
+
 Основа кузова и салона — [BMW M4 Competition M Package](https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b) автора [SRT Perfomance™](https://sketchfab.com/TheRealSRT), лицензия [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Данные об авторстве сохранены в [исходном GLB](https://github.com/yashgautam1205-code/HandGesture/blob/1c15c6fbfd95c98a4f036533e3e7ced00b5d053f/public/vehicles/bmw-m4/bmw-m4.glb).
 
 В Studio 04 изменены масштаб, материалы и отделка, выделены отдельные панели и стёкла, убраны высокое антикрыло и передние канарды. Для сборки добавлены S58, шасси, подвеска, колёса, оптика, графитовые контуры и анимация.
